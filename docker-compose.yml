@@ -1,67 +1,62 @@
-version: '3.8'
+# Sobe banco, API e painel: docker compose up --build
+# Precisa de um arquivo .env com JWT_SEGREDO e POSTGRES_SENHA (veja .env.example).
+# Dados de exemplo, uma vez: docker compose run --rm api npm run api:exemplos
+
+x-api: &api
+  build:
+    context: .
+    target: api
+  environment:
+    DATABASE_URL: postgres://nucleo:${POSTGRES_SENHA:?defina POSTGRES_SENHA no .env, só letras e números}@banco:5432/nucleo
+    JWT_SEGREDO: ${JWT_SEGREDO:?defina JWT_SEGREDO no .env}
+    ORIGENS_PERMITIDAS: ${ORIGENS_PERMITIDAS:-http://localhost:5101,http://localhost:5102}
+    CONFIAR_PROXY: "1"
+    MERCADOPAGO_ACCESS_TOKEN: ${MERCADOPAGO_ACCESS_TOKEN:-}
+    MERCADOPAGO_WEBHOOK_SEGREDO: ${MERCADOPAGO_WEBHOOK_SEGREDO:-}
+    URL_LOJA: ${URL_LOJA:-}
+    URL_API: ${URL_API:-}
 
 services:
-  # 1. Banco de Dados SQL Server 2022
-  sqlserver:
-    image: mcr.microsoft.com/mssql/server:2022-latest
-    container_name: gestao_sqlserver
+  banco:
+    image: postgres:16-alpine
     environment:
-      - ACCEPT_EULA=Y
-      - MSSQL_SA_PASSWORD=Your_Strong_Password123!
-    ports:
-      - "1433:1433"
+      POSTGRES_USER: nucleo
+      POSTGRES_PASSWORD: ${POSTGRES_SENHA:?defina POSTGRES_SENHA no .env, só letras e números}
+      POSTGRES_DB: nucleo
     volumes:
-      - sqlserver_data:/var/opt/mssql
+      - dados:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P 'Your_Strong_Password123!' -C -Q 'SELECT 1' || exit 1"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
-      start_period: 15s
-    networks:
-      - app-network
+      test: ["CMD-SHELL", "pg_isready -U nucleo -d nucleo"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
 
-  # 2. Backend ASP.NET Core Web API (.NET 9)
-  backend:
-    build:
-      context: ./backend
-      dockerfile: Dockerfile
-    container_name: gestao_backend_api
+  migrar:
+    <<: *api
+    command: ["npm", "run", "api:migrar"]
     depends_on:
-      sqlserver:
+      banco:
         condition: service_healthy
-    environment:
-      - ASPNETCORE_ENVIRONMENT=Production
-      - UseInMemoryDatabase=false
-      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=GestaoClientesPedidosDb;User Id=sa;Password=Your_Strong_Password123!;TrustServerCertificate=True;MultipleActiveResultSets=true
-      - Jwt__Key=MinhaChaveSuperSecretaDeAltaSegurancaParaGestaoClientesPedidos2026!@#
-      - Jwt__Issuer=GestaoClientesPedidosAPI
-      - Jwt__Audience=GestaoClientesPedidosClient
-      - Jwt__ExpireHours=12
-    ports:
-      - "5000:8080"
-    networks:
-      - app-network
 
-  # 3. Frontend React 18 + TypeScript (Nginx)
-  frontend:
-    build:
-      context: ./frontend
-      dockerfile: Dockerfile
-    container_name: gestao_frontend_spa
+  # Sem porta publicada: só o nginx fala com a API, e por isso X-Real-IP é confiável.
+  api:
+    <<: *api
+    restart: unless-stopped
     depends_on:
-      - backend
-    environment:
-      - VITE_API_URL=http://localhost:5000/api
-    ports:
-      - "3000:80"
-    networks:
-      - app-network
+      migrar:
+        condition: service_completed_successfully
 
-networks:
-  app-network:
-    driver: bridge
+  web:
+    build:
+      context: .
+      target: web
+      args:
+        VITE_API_URL: /api
+        VITE_LOJA_URL: ${VITE_LOJA_URL:-http://localhost:5101}
+    ports:
+      - "5102:80"
+    depends_on:
+      - api
 
 volumes:
-  sqlserver_data:
-    driver: local
+  dados:

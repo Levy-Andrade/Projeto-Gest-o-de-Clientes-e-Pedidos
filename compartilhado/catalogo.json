@@ -1,0 +1,1344 @@
+[
+  {
+    "id": 1,
+    "slug": "camiseta-essencial",
+    "nome": "Camiseta Essencial",
+    "categoria": "Camisetas",
+    "preco": 89.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Malha de algodão penteado, gola que não laceia e o símbolo da Núcleo no peito.",
+    "composicao": "100% algodão penteado, 180 g/m²",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/camiseta-essencial-preto-1.webp",
+          "/produtos/camiseta-essencial-preto-2.webp"
+        ]
+      },
+      {
+        "id": "branco",
+        "nome": "Branco",
+        "hex": "#f2f0ee",
+        "imagens": [
+          "/produtos/camiseta-essencial-branco-1.webp",
+          "/produtos/camiseta-essencial-branco-corpo.webp"
+        ]
+      },
+      {
+        "id": "roxo",
+        "nome": "Roxo",
+        "hex": "#5b21b6",
+        "imagens": [
+          "/produtos/camiseta-essencial-roxo-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC01-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 17
+      },
+      {
+        "sku": "NC01-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 19
+      },
+      {
+        "sku": "NC01-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 18
+      },
+      {
+        "sku": "NC01-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 10
+      },
+      {
+        "sku": "NC01-BRA-P",
+        "cor": "branco",
+        "tamanho": "P",
+        "estoque": 13
+      },
+      {
+        "sku": "NC01-BRA-M",
+        "cor": "branco",
+        "tamanho": "M",
+        "estoque": 24
+      },
+      {
+        "sku": "NC01-BRA-G",
+        "cor": "branco",
+        "tamanho": "G",
+        "estoque": 14
+      },
+      {
+        "sku": "NC01-BRA-GG",
+        "cor": "branco",
+        "tamanho": "GG",
+        "estoque": 6
+      },
+      {
+        "sku": "NC01-ROX-P",
+        "cor": "roxo",
+        "tamanho": "P",
+        "estoque": 18
+      },
+      {
+        "sku": "NC01-ROX-M",
+        "cor": "roxo",
+        "tamanho": "M",
+        "estoque": 20
+      },
+      {
+        "sku": "NC01-ROX-G",
+        "cor": "roxo",
+        "tamanho": "G",
+        "estoque": 19
+      },
+      {
+        "sku": "NC01-ROX-GG",
+        "cor": "roxo",
+        "tamanho": "GG",
+        "estoque": 2
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 2,
+    "slug": "camiseta-orbita",
+    "nome": "Camiseta Órbita",
+    "categoria": "Camisetas",
+    "preco": 109.9,
+    "precoAntigo": null,
+    "selo": "NOVO",
+    "descricao": "Estampa grande com as órbitas do símbolo da marca, em serigrafia de toque macio.",
+    "composicao": "100% algodão penteado, 180 g/m²",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/camiseta-orbita-preto-1.webp",
+          "/produtos/camiseta-orbita-preto-2.webp"
+        ]
+      },
+      {
+        "id": "branco",
+        "nome": "Branco",
+        "hex": "#f2f0ee",
+        "imagens": [
+          "/produtos/camiseta-orbita-branco-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC02-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 15
+      },
+      {
+        "sku": "NC02-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 26
+      },
+      {
+        "sku": "NC02-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 16
+      },
+      {
+        "sku": "NC02-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 0
+      },
+      {
+        "sku": "NC02-BRA-P",
+        "cor": "branco",
+        "tamanho": "P",
+        "estoque": 11
+      },
+      {
+        "sku": "NC02-BRA-M",
+        "cor": "branco",
+        "tamanho": "M",
+        "estoque": 22
+      },
+      {
+        "sku": "NC02-BRA-G",
+        "cor": "branco",
+        "tamanho": "G",
+        "estoque": 21
+      },
+      {
+        "sku": "NC02-BRA-GG",
+        "cor": "branco",
+        "tamanho": "GG",
+        "estoque": 4
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 3,
+    "slug": "camiseta-codigo",
+    "nome": "Camiseta Código",
+    "categoria": "Camisetas",
+    "preco": 109.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Para quem cria: chaves de código no peito e corte reto que combina com tudo.",
+    "composicao": "100% algodão penteado, 180 g/m²",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/camiseta-codigo-preto-1.webp"
+        ]
+      },
+      {
+        "id": "roxo",
+        "nome": "Roxo",
+        "hex": "#5b21b6",
+        "imagens": [
+          "/produtos/camiseta-codigo-roxo-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC03-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 13
+      },
+      {
+        "sku": "NC03-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 24
+      },
+      {
+        "sku": "NC03-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 14
+      },
+      {
+        "sku": "NC03-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 6
+      },
+      {
+        "sku": "NC03-ROX-P",
+        "cor": "roxo",
+        "tamanho": "P",
+        "estoque": 18
+      },
+      {
+        "sku": "NC03-ROX-M",
+        "cor": "roxo",
+        "tamanho": "M",
+        "estoque": 20
+      },
+      {
+        "sku": "NC03-ROX-G",
+        "cor": "roxo",
+        "tamanho": "G",
+        "estoque": 19
+      },
+      {
+        "sku": "NC03-ROX-GG",
+        "cor": "roxo",
+        "tamanho": "GG",
+        "estoque": 11
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 4,
+    "slug": "camiseta-treino",
+    "nome": "Camiseta Treino",
+    "categoria": "Camisetas",
+    "preco": 119.9,
+    "precoAntigo": 139.9,
+    "selo": "OFERTA",
+    "descricao": "Malha leve que seca rápido, com a barra arredondada para não prender no movimento.",
+    "composicao": "92% poliamida, 8% elastano",
+    "modelagem": "Atlética",
+    "cores": [
+      {
+        "id": "grafite",
+        "nome": "Grafite",
+        "hex": "#4a4a52",
+        "imagens": [
+          "/produtos/camiseta-treino-grafite-1.webp"
+        ]
+      },
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/camiseta-treino-preto-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC04-GRA-P",
+        "cor": "grafite",
+        "tamanho": "P",
+        "estoque": 11
+      },
+      {
+        "sku": "NC04-GRA-M",
+        "cor": "grafite",
+        "tamanho": "M",
+        "estoque": 22
+      },
+      {
+        "sku": "NC04-GRA-G",
+        "cor": "grafite",
+        "tamanho": "G",
+        "estoque": 21
+      },
+      {
+        "sku": "NC04-GRA-GG",
+        "cor": "grafite",
+        "tamanho": "GG",
+        "estoque": 4
+      },
+      {
+        "sku": "NC04-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 16
+      },
+      {
+        "sku": "NC04-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 18
+      },
+      {
+        "sku": "NC04-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 17
+      },
+      {
+        "sku": "NC04-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 9
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 5,
+    "slug": "oversized-gravidade",
+    "nome": "Oversized Gravidade",
+    "categoria": "Oversized",
+    "preco": 149.9,
+    "precoAntigo": 179.9,
+    "selo": "OFERTA",
+    "descricao": "Ombro caído, malha encorpada e a órbita da marca estampada em tamanho grande.",
+    "composicao": "100% algodão, 240 g/m²",
+    "modelagem": "Oversized",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/oversized-gravidade-preto-2.webp",
+          "/produtos/oversized-gravidade-preto-1.webp"
+        ]
+      },
+      {
+        "id": "areia",
+        "nome": "Areia",
+        "hex": "#d8cbb8",
+        "imagens": [
+          "/produtos/oversized-gravidade-areia-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC05-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 18
+      },
+      {
+        "sku": "NC05-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 20
+      },
+      {
+        "sku": "NC05-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 19
+      },
+      {
+        "sku": "NC05-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 11
+      },
+      {
+        "sku": "NC05-ARE-P",
+        "cor": "areia",
+        "tamanho": "P",
+        "estoque": 0
+      },
+      {
+        "sku": "NC05-ARE-M",
+        "cor": "areia",
+        "tamanho": "M",
+        "estoque": 25
+      },
+      {
+        "sku": "NC05-ARE-G",
+        "cor": "areia",
+        "tamanho": "G",
+        "estoque": 15
+      },
+      {
+        "sku": "NC05-ARE-GG",
+        "cor": "areia",
+        "tamanho": "GG",
+        "estoque": 7
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 6,
+    "slug": "oversized-noite",
+    "nome": "Oversized Noite",
+    "categoria": "Oversized",
+    "preco": 149.9,
+    "precoAntigo": null,
+    "selo": "NOVO",
+    "descricao": "Uma faixa diagonal de um lado ao outro do corpo. Malha pesada, caimento reto.",
+    "composicao": "100% algodão, 240 g/m²",
+    "modelagem": "Oversized",
+    "cores": [
+      {
+        "id": "roxo",
+        "nome": "Roxo",
+        "hex": "#5b21b6",
+        "imagens": [
+          "/produtos/oversized-noite-roxo-1.webp"
+        ]
+      },
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/oversized-noite-preto-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC06-ROX-P",
+        "cor": "roxo",
+        "tamanho": "P",
+        "estoque": 16
+      },
+      {
+        "sku": "NC06-ROX-M",
+        "cor": "roxo",
+        "tamanho": "M",
+        "estoque": 2
+      },
+      {
+        "sku": "NC06-ROX-G",
+        "cor": "roxo",
+        "tamanho": "G",
+        "estoque": 17
+      },
+      {
+        "sku": "NC06-ROX-GG",
+        "cor": "roxo",
+        "tamanho": "GG",
+        "estoque": 9
+      },
+      {
+        "sku": "NC06-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 12
+      },
+      {
+        "sku": "NC06-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 23
+      },
+      {
+        "sku": "NC06-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 22
+      },
+      {
+        "sku": "NC06-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 5
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 7,
+    "slug": "oversized-base",
+    "nome": "Oversized Base",
+    "categoria": "Oversized",
+    "preco": 129.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Sem estampa, só o tecido certo e o corte certo. A peça que resolve o dia.",
+    "composicao": "100% algodão, 240 g/m²",
+    "modelagem": "Oversized",
+    "cores": [
+      {
+        "id": "areia",
+        "nome": "Areia",
+        "hex": "#d8cbb8",
+        "imagens": [
+          "/produtos/oversized-base-areia-1.webp"
+        ]
+      },
+      {
+        "id": "branco",
+        "nome": "Branco",
+        "hex": "#f2f0ee",
+        "imagens": [
+          "/produtos/oversized-base-branco-1.webp"
+        ]
+      },
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/oversized-base-preto-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC07-ARE-P",
+        "cor": "areia",
+        "tamanho": "P",
+        "estoque": 14
+      },
+      {
+        "sku": "NC07-ARE-M",
+        "cor": "areia",
+        "tamanho": "M",
+        "estoque": 25
+      },
+      {
+        "sku": "NC07-ARE-G",
+        "cor": "areia",
+        "tamanho": "G",
+        "estoque": 15
+      },
+      {
+        "sku": "NC07-ARE-GG",
+        "cor": "areia",
+        "tamanho": "GG",
+        "estoque": 7
+      },
+      {
+        "sku": "NC07-BRA-P",
+        "cor": "branco",
+        "tamanho": "P",
+        "estoque": 10
+      },
+      {
+        "sku": "NC07-BRA-M",
+        "cor": "branco",
+        "tamanho": "M",
+        "estoque": 21
+      },
+      {
+        "sku": "NC07-BRA-G",
+        "cor": "branco",
+        "tamanho": "G",
+        "estoque": 20
+      },
+      {
+        "sku": "NC07-BRA-GG",
+        "cor": "branco",
+        "tamanho": "GG",
+        "estoque": 3
+      },
+      {
+        "sku": "NC07-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 15
+      },
+      {
+        "sku": "NC07-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 26
+      },
+      {
+        "sku": "NC07-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 16
+      },
+      {
+        "sku": "NC07-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 8
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 8,
+    "slug": "regata-impulso",
+    "nome": "Regata Impulso",
+    "categoria": "Regatas",
+    "preco": 79.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Cava aberta e malha fresca, feita para dias quentes e treinos longos.",
+    "composicao": "100% algodão penteado, 160 g/m²",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/regata-impulso-preto-1.webp"
+        ]
+      },
+      {
+        "id": "branco",
+        "nome": "Branco",
+        "hex": "#f2f0ee",
+        "imagens": [
+          "/produtos/regata-impulso-branco-1.webp"
+        ]
+      },
+      {
+        "id": "roxo",
+        "nome": "Roxo",
+        "hex": "#5b21b6",
+        "imagens": [
+          "/produtos/regata-impulso-roxo-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC08-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 12
+      },
+      {
+        "sku": "NC08-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 23
+      },
+      {
+        "sku": "NC08-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 22
+      },
+      {
+        "sku": "NC08-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 5
+      },
+      {
+        "sku": "NC08-BRA-P",
+        "cor": "branco",
+        "tamanho": "P",
+        "estoque": 17
+      },
+      {
+        "sku": "NC08-BRA-M",
+        "cor": "branco",
+        "tamanho": "M",
+        "estoque": 19
+      },
+      {
+        "sku": "NC08-BRA-G",
+        "cor": "branco",
+        "tamanho": "G",
+        "estoque": 18
+      },
+      {
+        "sku": "NC08-BRA-GG",
+        "cor": "branco",
+        "tamanho": "GG",
+        "estoque": 10
+      },
+      {
+        "sku": "NC08-ROX-P",
+        "cor": "roxo",
+        "tamanho": "P",
+        "estoque": 13
+      },
+      {
+        "sku": "NC08-ROX-M",
+        "cor": "roxo",
+        "tamanho": "M",
+        "estoque": 24
+      },
+      {
+        "sku": "NC08-ROX-G",
+        "cor": "roxo",
+        "tamanho": "G",
+        "estoque": 14
+      },
+      {
+        "sku": "NC08-ROX-GG",
+        "cor": "roxo",
+        "tamanho": "GG",
+        "estoque": 6
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 9,
+    "slug": "regata-linha",
+    "nome": "Regata Linha",
+    "categoria": "Regatas",
+    "preco": 84.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Lisa, com gola alta e cava larga. Vai do treino para a rua.",
+    "composicao": "100% algodão penteado, 160 g/m²",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "grafite",
+        "nome": "Grafite",
+        "hex": "#4a4a52",
+        "imagens": [
+          "/produtos/regata-linha-grafite-1.webp"
+        ]
+      },
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/regata-linha-preto-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC09-GRA-P",
+        "cor": "grafite",
+        "tamanho": "P",
+        "estoque": 10
+      },
+      {
+        "sku": "NC09-GRA-M",
+        "cor": "grafite",
+        "tamanho": "M",
+        "estoque": 21
+      },
+      {
+        "sku": "NC09-GRA-G",
+        "cor": "grafite",
+        "tamanho": "G",
+        "estoque": 20
+      },
+      {
+        "sku": "NC09-GRA-GG",
+        "cor": "grafite",
+        "tamanho": "GG",
+        "estoque": 3
+      },
+      {
+        "sku": "NC09-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 15
+      },
+      {
+        "sku": "NC09-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 26
+      },
+      {
+        "sku": "NC09-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 16
+      },
+      {
+        "sku": "NC09-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 8
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 10,
+    "slug": "manga-longa-eixo",
+    "nome": "Manga Longa Eixo",
+    "categoria": "Manga longa",
+    "preco": 149.9,
+    "precoAntigo": null,
+    "selo": "NOVO",
+    "descricao": "Punho firme e o símbolo pequeno no peito. Boa sozinha ou por baixo da jaqueta.",
+    "composicao": "100% algodão, 200 g/m²",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/manga-longa-eixo-preto-1.webp",
+          "/produtos/manga-longa-eixo-preto-2.webp"
+        ]
+      },
+      {
+        "id": "branco",
+        "nome": "Branco",
+        "hex": "#f2f0ee",
+        "imagens": [
+          "/produtos/manga-longa-eixo-branco-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC10-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 17
+      },
+      {
+        "sku": "NC10-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 19
+      },
+      {
+        "sku": "NC10-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 18
+      },
+      {
+        "sku": "NC10-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 10
+      },
+      {
+        "sku": "NC10-BRA-P",
+        "cor": "branco",
+        "tamanho": "P",
+        "estoque": 13
+      },
+      {
+        "sku": "NC10-BRA-M",
+        "cor": "branco",
+        "tamanho": "M",
+        "estoque": 24
+      },
+      {
+        "sku": "NC10-BRA-G",
+        "cor": "branco",
+        "tamanho": "G",
+        "estoque": 2
+      },
+      {
+        "sku": "NC10-BRA-GG",
+        "cor": "branco",
+        "tamanho": "GG",
+        "estoque": 6
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 11,
+    "slug": "manga-longa-turno",
+    "nome": "Manga Longa Turno",
+    "categoria": "Manga longa",
+    "preco": 139.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Malha macia para noite fria, com o símbolo pequeno no peito.",
+    "composicao": "100% algodão, 200 g/m²",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "roxo",
+        "nome": "Roxo",
+        "hex": "#5b21b6",
+        "imagens": [
+          "/produtos/manga-longa-turno-roxo-1.webp"
+        ]
+      },
+      {
+        "id": "grafite",
+        "nome": "Grafite",
+        "hex": "#4a4a52",
+        "imagens": [
+          "/produtos/manga-longa-turno-grafite-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC11-ROX-P",
+        "cor": "roxo",
+        "tamanho": "P",
+        "estoque": 15
+      },
+      {
+        "sku": "NC11-ROX-M",
+        "cor": "roxo",
+        "tamanho": "M",
+        "estoque": 26
+      },
+      {
+        "sku": "NC11-ROX-G",
+        "cor": "roxo",
+        "tamanho": "G",
+        "estoque": 16
+      },
+      {
+        "sku": "NC11-ROX-GG",
+        "cor": "roxo",
+        "tamanho": "GG",
+        "estoque": 8
+      },
+      {
+        "sku": "NC11-GRA-P",
+        "cor": "grafite",
+        "tamanho": "P",
+        "estoque": 11
+      },
+      {
+        "sku": "NC11-GRA-M",
+        "cor": "grafite",
+        "tamanho": "M",
+        "estoque": 22
+      },
+      {
+        "sku": "NC11-GRA-G",
+        "cor": "grafite",
+        "tamanho": "G",
+        "estoque": 21
+      },
+      {
+        "sku": "NC11-GRA-GG",
+        "cor": "grafite",
+        "tamanho": "GG",
+        "estoque": 4
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 12,
+    "slug": "shorts-ritmo",
+    "nome": "Shorts Ritmo",
+    "categoria": "Shorts",
+    "preco": 119.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Cintura elástica, bolsos fundos e tecido que não marca suor.",
+    "composicao": "100% poliamida",
+    "modelagem": "Regular",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/shorts-ritmo-preto-1.webp"
+        ]
+      },
+      {
+        "id": "grafite",
+        "nome": "Grafite",
+        "hex": "#4a4a52",
+        "imagens": [
+          "/produtos/shorts-ritmo-grafite-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC12-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 13
+      },
+      {
+        "sku": "NC12-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 24
+      },
+      {
+        "sku": "NC12-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 14
+      },
+      {
+        "sku": "NC12-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 6
+      },
+      {
+        "sku": "NC12-GRA-P",
+        "cor": "grafite",
+        "tamanho": "P",
+        "estoque": 18
+      },
+      {
+        "sku": "NC12-GRA-M",
+        "cor": "grafite",
+        "tamanho": "M",
+        "estoque": 20
+      },
+      {
+        "sku": "NC12-GRA-G",
+        "cor": "grafite",
+        "tamanho": "G",
+        "estoque": 19
+      },
+      {
+        "sku": "NC12-GRA-GG",
+        "cor": "grafite",
+        "tamanho": "GG",
+        "estoque": 11
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 13,
+    "slug": "shorts-leve",
+    "nome": "Shorts Leve",
+    "categoria": "Shorts",
+    "preco": 99.9,
+    "precoAntigo": 119.9,
+    "selo": "OFERTA",
+    "descricao": "Mais curto e mais leve, com barra aberta na lateral.",
+    "composicao": "100% poliamida",
+    "modelagem": "Curto",
+    "cores": [
+      {
+        "id": "roxo",
+        "nome": "Roxo",
+        "hex": "#5b21b6",
+        "imagens": [
+          "/produtos/shorts-leve-roxo-1.webp"
+        ]
+      },
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/shorts-leve-preto-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC13-ROX-P",
+        "cor": "roxo",
+        "tamanho": "P",
+        "estoque": 11
+      },
+      {
+        "sku": "NC13-ROX-M",
+        "cor": "roxo",
+        "tamanho": "M",
+        "estoque": 22
+      },
+      {
+        "sku": "NC13-ROX-G",
+        "cor": "roxo",
+        "tamanho": "G",
+        "estoque": 21
+      },
+      {
+        "sku": "NC13-ROX-GG",
+        "cor": "roxo",
+        "tamanho": "GG",
+        "estoque": 4
+      },
+      {
+        "sku": "NC13-PRE-P",
+        "cor": "preto",
+        "tamanho": "P",
+        "estoque": 2
+      },
+      {
+        "sku": "NC13-PRE-M",
+        "cor": "preto",
+        "tamanho": "M",
+        "estoque": 18
+      },
+      {
+        "sku": "NC13-PRE-G",
+        "cor": "preto",
+        "tamanho": "G",
+        "estoque": 17
+      },
+      {
+        "sku": "NC13-PRE-GG",
+        "cor": "preto",
+        "tamanho": "GG",
+        "estoque": 9
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 14,
+    "slug": "ecobag-nucleo",
+    "nome": "Ecobag Núcleo",
+    "categoria": "Acessórios",
+    "preco": 59.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Lona resistente com alça longa. Cabe o treino, o mercado e o notebook.",
+    "composicao": "100% algodão cru, 340 g/m²",
+    "modelagem": "38 × 42 cm",
+    "cores": [
+      {
+        "id": "areia",
+        "nome": "Areia",
+        "hex": "#d8cbb8",
+        "imagens": [
+          "/produtos/ecobag-nucleo-areia-1.webp"
+        ]
+      },
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/ecobag-nucleo-preto-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "Único"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC14-ARE-U",
+        "cor": "areia",
+        "tamanho": "Único",
+        "estoque": 18
+      },
+      {
+        "sku": "NC14-PRE-U",
+        "cor": "preto",
+        "tamanho": "Único",
+        "estoque": 14
+      }
+    ],
+    "ativo": true
+  },
+  {
+    "id": 15,
+    "slug": "garrafa-nucleo",
+    "nome": "Garrafa Núcleo",
+    "categoria": "Acessórios",
+    "preco": 79.9,
+    "precoAntigo": null,
+    "selo": null,
+    "descricao": "Aço inox com parede dupla. Mantém gelado o treino inteiro.",
+    "composicao": "Aço inox 304",
+    "modelagem": "750 ml",
+    "cores": [
+      {
+        "id": "preto",
+        "nome": "Preto",
+        "hex": "#17161a",
+        "imagens": [
+          "/produtos/garrafa-nucleo-preto-1.webp"
+        ]
+      },
+      {
+        "id": "roxo",
+        "nome": "Roxo",
+        "hex": "#5b21b6",
+        "imagens": [
+          "/produtos/garrafa-nucleo-roxo-1.webp"
+        ]
+      },
+      {
+        "id": "branco",
+        "nome": "Branco",
+        "hex": "#f2f0ee",
+        "imagens": [
+          "/produtos/garrafa-nucleo-branco-1.webp"
+        ]
+      }
+    ],
+    "tamanhos": [
+      "Único"
+    ],
+    "variacoes": [
+      {
+        "sku": "NC15-PRE-U",
+        "cor": "preto",
+        "tamanho": "Único",
+        "estoque": 16
+      },
+      {
+        "sku": "NC15-ROX-U",
+        "cor": "roxo",
+        "tamanho": "Único",
+        "estoque": 12
+      },
+      {
+        "sku": "NC15-BRA-U",
+        "cor": "branco",
+        "tamanho": "Único",
+        "estoque": 17
+      }
+    ],
+    "ativo": true
+  }
+]

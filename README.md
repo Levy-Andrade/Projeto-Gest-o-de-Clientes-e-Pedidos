@@ -1,244 +1,133 @@
-# 📊 Sistema de Gestão de Clientes e Pedidos (Full Stack)
+# Gestão de Clientes e Pedidos
 
-[![.NET 9](https://img.shields.io/badge/.NET-9.0-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-Web%20API-512BD4?style=flat&logo=.net&logoColor=white)](https://learn.microsoft.com/aspnet/core)
-[![Entity Framework Core](https://img.shields.io/badge/EF%20Core-9.0-512BD4?style=flat)](https://learn.microsoft.com/ef/core)
-[![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-CC292B?style=flat&logo=microsoft-sql-server&logoColor=white)](https://www.microsoft.com/sql-server)
-[![React](https://img.shields.io/badge/React-18%2B-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
+Painel que administra a **Núcleo**, uma loja virtual de camisetas fictícia. Mostra o que separar, enviar e repor, e guarda clientes, produtos e estoque. Também serve para outros ramos: quem cria a própria empresa escolhe moda, alimentação, beleza ou outro, e o sistema troca os nomes (cor e tamanho viram sabor e porção, por exemplo).
 
-> Sistema corporativo completo para gestão comercial, controle de clientes, catálogo de produtos, emissão e fluxo de pedidos de venda com controle automático de estoque e dashboard executivo com indicadores em tempo real.
+O front-end está em `src/`. O back-end, em `server/`, tem documentação própria: [server/README.md](server/README.md).
 
----
+> Projeto de portfólio. Marca, clientes, pedidos e valores são fictícios, e nenhum pagamento é cobrado.
 
-## 🎯 Objetivo do Projeto
-
-Projeto desenvolvido para demonstrar domínio prático de padrões de arquitetura de software, desenvolvimento de **APIs RESTful de alta performance em C# / .NET 9**, modelagem de dados relacional com **Entity Framework Core e SQL Server**, autenticação stateless com **JWT Bearer**, interfaces ricas e reativas com **React + TypeScript**, testes unitários automatizados com **xUnit + Moq** e orquestração de microsserviços com **Docker & Docker Compose**.
-
----
-
-## 🚀 Funcionalidades Principais
-
-- 🔐 **Autenticação & Autorização JWT**:
-  - Registro e autenticação de usuários com criptografia segura (`BCrypt`).
-  - Geração de tokens JWT com expiração, validação de assinatura e claims de perfil.
-  - Rotas protegidas tanto na API (Authorization Middleware) quanto no Front-end (Guards).
-
-- 👥 **Gestão Completa de Clientes (CRUD)**:
-  - Cadastro completo: Nome, Email, CPF/CNPJ, Telefone, Endereço e Status.
-  - Busca textual em tempo real com debounce (por nome, documento ou contato).
-  - Validação de formato de documento e restrição de exclusão para clientes com pedidos ativos.
-
-- 📦 **Catálogo & Controle de Estoque de Produtos (CRUD)**:
-  - Cadastro de itens com Código/SKU único, Preço e Quantidade em Estoque.
-  - Identificação visual e alertas em tempo real de produtos com estoque crítico (< 5 unidades).
-
-- 🛒 **Gestão de Pedidos & Faturamento**:
-  - Emissão de pedidos com múltiplos itens e cálculo dinâmico de subtotais e descontos.
-  - **Controle Transacional de Estoque**: Baixa automática no momento da criação da venda e estorno automático caso o pedido seja cancelado.
-  - Ciclo de vida completo: `Pendente` ➔ `Processando` ➔ `Enviado` ➔ `Concluido` (ou `Cancelado`).
-  - Modal com fatura detalhada e visão fiscal do pedido.
-
-- 📈 **Dashboard Executivo em Tempo Real**:
-  - Indicadores de faturamento total, vendas do mês vigente, volume de pedidos e taxa de clientes ativos.
-  - Histórico de faturamento mensal dos últimos 6 meses.
-  - Distribuição gráfica por status de pedido e ranking dos **Top 5 Clientes**.
-
-- 🛡️ **Engenharia & Confiabilidade**:
-  - Tratamento global de exceções formatado no padrão **RFC 7807 (ProblemDetails)**.
-  - Feedback visual rico: Estados de *Loading*, *Empty State*, *Error State com Retry* e *Toasts temporários*.
-  - Suíte com 13+ testes unitários automatizados cobrindo regras de negócio e serviços.
-
----
-
-## 🏛️ Arquitetura do Sistema
-
-O backend foi arquitetado seguindo o padrão em **Camadas Limpas (Layered Architecture)** com fluxo unidirecional:
-**`Controller ➔ Service ➔ Repository ➔ Entity Framework Core ➔ SQL Server`**
-
-```
-gestao-clientes-pedidos/
-├── backend/
-│   ├── GestaoClientesPedidos.API/             # Controllers, Middlewares, Swagger, Configurações
-│   ├── GestaoClientesPedidos.Core/            # Entidades, Enums, DTOs, Interfaces, Exceptions de Domínio
-│   ├── GestaoClientesPedidos.Infrastructure/  # EF Core, AppDbContext, Repositórios, Serviços, Seeding
-│   └── GestaoClientesPedidos.Tests/           # Testes unitários com xUnit + Moq + FluentAssertions
-├── frontend/                                  # SPA React 18+ + TypeScript + Vite + Tailwind CSS
-│   ├── src/
-│   │   ├── components/ (common, layout)
-│   │   ├── contexts/   (AuthContext)
-│   │   ├── pages/      (Login, Register, Dashboard, Clientes, Produtos, Pedidos)
-│   │   ├── services/   (Axios HTTP Client com Interceptors)
-│   │   └── types/      (DTOs e Interfaces TS)
-│   ├── Dockerfile
-│   └── nginx.conf
-├── docker-compose.yml                         # Backend (.NET 9) + Frontend (Nginx) + SQL Server 2022
-├── .gitignore
-└── README.md
-```
-
----
-
-## 🗄️ Modelo de Dados (Diagrama ER)
-
-```mermaid
-erDiagram
-    USUARIOS {
-        int Id PK
-        string Nome
-        string Email
-        string SenhaHash
-        string Perfil
-        bool Ativo
-        datetime CriadoEm
-    }
-
-    CLIENTES {
-        int Id PK
-        string Nome
-        string Email
-        string Documento UK
-        string Telefone
-        string Endereco
-        string Cidade
-        string Estado
-        string Cep
-        bool Ativo
-        datetime CriadoEm
-    }
-
-    PRODUTOS {
-        int Id PK
-        string Nome
-        string Descricao
-        string Sku UK
-        decimal Preco
-        int Estoque
-        bool Ativo
-        datetime CriadoEm
-    }
-
-    PEDIDOS {
-        int Id PK
-        int ClienteId FK
-        datetime DataPedido
-        string Status
-        decimal ValorTotal
-        decimal Desconto
-        string Observacoes
-        datetime CriadoEm
-    }
-
-    PEDIDO_ITENS {
-        int Id PK
-        int PedidoId FK
-        int ProdutoId FK
-        int Quantidade
-        decimal PrecoUnitario
-        datetime CriadoEm
-    }
-
-    CLIENTES ||--o{ PEDIDOS : "possui"
-    PEDIDOS ||--|{ PEDIDO_ITENS : "contém"
-    PRODUTOS ||--o{ PEDIDO_ITENS : "composto_por"
-```
-
----
-
-## 🔌 Principais Endpoints da API
-
-A documentação interativa Swagger está disponível na raiz da API (`http://localhost:5000/`).
-
-| Módulo | Método | Endpoint | Descrição | Autenticação |
-|---|---|---|---|:---:|
-| **Auth** | `POST` | `/api/auth/login` | Realiza login e gera token JWT | Pública |
-| **Auth** | `POST` | `/api/auth/register` | Cria novo usuário no sistema | Pública |
-| **Dashboard**| `GET` | `/api/dashboard/metrics` | Obtém métricas, faturamento e históricos | `Bearer JWT` |
-| **Clientes** | `GET` | `/api/clientes` | Lista clientes paginados com filtro de busca | `Bearer JWT` |
-| **Clientes** | `GET` | `/api/clientes/{id}` | Obtém detalhes de um cliente | `Bearer JWT` |
-| **Clientes** | `POST`| `/api/clientes` | Cadastra um novo cliente | `Bearer JWT` |
-| **Clientes** | `PUT` | `/api/clientes/{id}` | Atualiza dados do cliente | `Bearer JWT` |
-| **Clientes** | `DELETE`| `/api/clientes/{id}` | Remove um cliente sem pedidos | `Bearer JWT` |
-| **Produtos** | `GET` | `/api/produtos` | Lista catálogo com paginação e busca | `Bearer JWT` |
-| **Produtos** | `GET` | `/api/produtos/estoque-critico` | Lista produtos com estoque < 5 un. | `Bearer JWT` |
-| **Produtos** | `POST`| `/api/produtos` | Cadastra novo produto com SKU único | `Bearer JWT` |
-| **Produtos** | `PUT` | `/api/produtos/{id}` | Atualiza preço, estoque e dados | `Bearer JWT` |
-| **Produtos** | `DELETE`| `/api/produtos/{id}` | Remove produto do catálogo | `Bearer JWT` |
-| **Pedidos**  | `GET` | `/api/pedidos` | Lista pedidos com filtro de status e cliente | `Bearer JWT` |
-| **Pedidos**  | `GET` | `/api/pedidos/{id}` | Exibe detalhes fiscais e itens do pedido | `Bearer JWT` |
-| **Pedidos**  | `POST`| `/api/pedidos` | Cria pedido com baixa de estoque | `Bearer JWT` |
-| **Pedidos**  | `PATCH`| `/api/pedidos/{id}/status` | Altera status do pedido | `Bearer JWT` |
-| **Pedidos**  | `DELETE`| `/api/pedidos/{id}` | Cancela pedido e estorna estoque | `Bearer JWT` |
-
----
-
-## 🛠️ Como Executar o Projeto
-
-### Opção 1: Via Docker Compose (Recomendado)
-
-Suba toda a infraestrutura (SQL Server + API .NET 9 + Frontend React Nginx) com um único comando:
+## Ver funcionando
 
 ```bash
-docker-compose up --build -d
-```
-
-Acesse os serviços:
-- **Frontend SPA**: `http://localhost:3000`
-- **Swagger / Backend API**: `http://localhost:5000`
-- **SQL Server**: `localhost:1433` (`sa` / `Your_Strong_Password123!`)
-
----
-
-### Opção 2: Execução Local (Desenvolvimento)
-
-#### 1. Backend (.NET 9 API)
-```bash
-cd backend/GestaoClientesPedidos.API
-dotnet run
-```
-*A API será iniciada em `http://localhost:5000` com banco em memória populado automaticamente (ou conectando ao SQL Server conforme appsettings.json).*
-
-#### 2. Executar Testes Unitários
-```bash
-cd backend
-dotnet test
-```
-
-#### 3. Frontend (React + Vite)
-```bash
-cd frontend
 npm install
-npm run dev
+npm run dev        # http://localhost:5102
 ```
-*O frontend iniciará em `http://localhost:5173`.*
 
----
+Na tela de entrada, clique em **Ver com a loja Núcleo**. Não precisa de cadastro nem de servidor.
 
-## 🔑 Credenciais Padrão (Seed)
-
-O banco de dados já inicializa pré-populado com dados para testes imediatos:
-
-| Perfil | E-mail | Senha |
+| Conta de exemplo | Senha | O que pode |
 |---|---|---|
-| **Administrador** | `admin@gestao.com` | `Admin@123456` |
-| **Operador** | `operador@gestao.com` | `Operador@123456` |
+| `demo@nucleo.com` | `nucleo123` | Tudo |
+| `operador@nucleo.com` | `nucleo123` | Pedidos, clientes e estoque. Não exclui nem muda os dados da empresa |
 
----
+## Os dois modos
 
-## 💡 Decisões Técnicas e Boas Práticas
+| | Demonstração | API |
+|---|---|---|
+| Como ligar | Não defina `VITE_API_URL` | `VITE_API_URL=http://localhost:5103/api` |
+| Onde ficam os dados | No navegador (`localStorage`) | No Postgres, pelo servidor |
+| Para que serve | Publicar o site sem servidor | Uso com back-end de verdade |
 
-1. **Repository Pattern & Generic Repository**: Desacoplamento da camada de acesso a dados (ORM) da lógica de negócios, facilitando a testabilidade com mocks em memória.
-2. **DTO (Data Transfer Object) Pattern**: Blindagem das entidades de banco de dados, impedindo *over-posting* e serialização de dados sensíveis (ex: hashes de senha).
-3. **Tratamento Global de Exceções**: Middleware centralizado que padroniza todas as respostas de erro HTTP (400, 401, 404, 422, 500) com mensagens amigáveis.
-4. **Validação de Estoque Transacional**: Antes da confirmação do pedido, verifica-se a disponibilidade real dos produtos; em caso de cancelamento posterior, os itens são devolvidos com precisão ao inventário.
-5. **Debounce em Buscas no Frontend**: Otimização de requisições de rede evitando chamadas redundantes a cada tecla digitada pelo usuário.
-6. **Contêineres Multi-Stage**: Imagens Docker otimizadas, leves e seguras, separando o ambiente de compilação/SDK do ambiente de execução/runtime enxuto.
+O modo é escolhido no build. Se a API falhar, a tela mostra o erro. Ela nunca passa a usar dados do navegador no lugar.
 
----
+Para rodar com a API, em dois terminais:
 
-## 👨‍💻 Autor
+```bash
+npm run api:dev                                          # porta 5103, com banco embutido
+VITE_API_URL=http://localhost:5103/api npm run dev       # porta 5102
+```
 
-Desenvolvido por **Levy Dev** — Engenheiro de Software Full Stack.  
-Focado em desenvolvimento de soluções escaláveis em **C# / .NET**, **SQL Server** e **React**.
+No Windows, crie um arquivo `.env` a partir de `.env.example` em vez de escrever a variável antes do comando. `VITE_LOJA_URL` é o endereço da loja usado no botão "Abrir a loja". Sem ela, vale o endereço publicado da Núcleo.
+
+## Como se liga à loja
+
+Com servidor, a loja e o painel usam a mesma API, e o pedido aparece aqui assim que a compra é feita.
+
+Na demonstração os dois sites ficam em domínios diferentes e não há servidor entre eles. Por isso a loja abre o painel com o pedido no fim do endereço (`/#pedido=...`), parte que o navegador não envia a servidor nenhum. O painel:
+
+1. limpa o endereço e confere o formato de cada campo;
+2. calcula os valores de novo pelo próprio catálogo, sem usar preço vindo do link;
+3. importa uma vez só, baixa o estoque e abre o pedido.
+
+E-mail, telefone e endereço não vão no link. O botão **Simular pedido da loja** faz chegar um pedido sem abrir a outra página.
+
+## Telas
+
+- **Painel:** faturamento por dia com comparação ao período anterior, etapas dos pedidos, mais vendidos, categorias, estoque baixo com reposição na hora e a lista do que fazer agora.
+- **Pedidos:** quadro por etapa (arrastando ou pelo botão) e tabela com busca, filtros no endereço, ordenação e planilha para o Excel em português.
+- **Pedido:** itens, valores passo a passo, linha do tempo, cancelamento com devolução ao estoque, etiqueta e romaneio para imprimir. O código de barras é Code 39 e pode ser lido por leitor comum.
+- **Novo pedido:** cliente existente ou criado ali, quantidade limitada ao estoque, cupom e total ao vivo.
+- **Clientes:** lista, histórico, total gasto e observações.
+- **Produtos:** estoque editável por cor e tamanho, com desfazer, e combinações geradas com SKU sugerido.
+- **Configurações:** empresa, loja conectada, equipe e dados de exemplo.
+
+`Ctrl+K` (ou `⌘K`) busca em tudo. O tema segue o aparelho e pode ser fixado em claro ou escuro.
+
+## Tecnologias
+
+React 19, TypeScript, React Router 7, Vite e CSS próprio com variáveis. Ícones Lucide e fontes Sora e Onest, servidas pelo próprio site. Os gráficos são SVG escritos no projeto. Testes com Vitest e Testing Library, revisão de código com Oxlint. O servidor usa Hono, Zod e Postgres.
+
+## Organização
+
+```
+src/
+  inicio.tsx     entrada do site
+  aplicacao/     rotas, menu, sessão, avisos, busca, recebimento do pedido da loja
+  telas/         uma por arquivo
+  pecas/         campos, diálogo, gráfico, foto, selos
+  servicos/      contrato único, com as versões demonstração e API
+  uteis/         formatos, planilha, SKU e nomes de cada ramo
+  estilo/        cores, peças e telas
+compartilhado/   tipos, regras de preço e dados de exemplo, usados pelo site e pelo servidor
+server/  api/    back-end
+tests/           web (telas e serviços) e server
+```
+
+## Comandos
+
+| Comando | Faz |
+|---|---|
+| `npm run dev` | Site em desenvolvimento |
+| `npm run build` | Confere os tipos e gera `dist/` |
+| `npm test` | Todos os testes |
+| `npm run lint` | Revisão do código |
+| `npm run api:dev` | Servidor em desenvolvimento |
+
+## Decisões
+
+- **Um contrato para os dois modos.** As telas não sabem se falam com o navegador ou com o servidor.
+- **As mesmas regras nos dois lados.** Preço, cupom, frete e etapas ficam em `compartilhado/`. O servidor sempre recalcula.
+- **Contas em centavos inteiros**, para não sobrar nem faltar um centavo.
+- **Arrastar é atalho.** Tudo o que o quadro faz também tem botão, para teclado e celular.
+- **Quem já comprou não é apagado.** Cliente com pedido e produto vendido são desativados, e o histórico continua inteiro.
+- **Dados estragados não travam o site.** A demonstração guarda uma cópia do que estava salvo e recomeça com os exemplos.
+
+## Limites
+
+- Na demonstração os dados existem só naquele navegador. Limpar os dados do site apaga tudo, e quem sabe mexer no navegador consegue alterar esses dados.
+- A senha da demonstração não é guardada, só um código derivado dela. Mesmo assim, não use uma senha sua de verdade.
+- A equipe é só para leitura: ainda não há convite de pessoas.
+- Não há envio de foto. Produto novo aparece com um símbolo no lugar.
+- Cupom e frete são fixos, iguais aos da loja Núcleo, também para empresas novas.
+- Marcar um pedido como devolvido não devolve dinheiro. Isso é feito no meio de pagamento.
+
+## Autor
+
+Levy Andrade: [Portfólio](https://portif-lio-levy-andrade.vercel.app/), [GitHub](https://github.com/Levy-Andrade), [LinkedIn](https://www.linkedin.com/in/levy-andrade/)
+
+## Fotos
+
+As fotos são do [Unsplash](https://unsplash.com/license), com licença livre inclusive para uso comercial. As marcas que apareciam nas peças foram apagadas, algumas cores foram criadas a partir da mesma foto e as estampas da Núcleo foram aplicadas por cima. As pessoas fotografadas não têm ligação com o projeto.
+
+| Foto | Autor |
+| --- | --- |
+| [Camiseta branca no cabide](https://unsplash.com/photos/acn5ERAeSb4) | Haryo Setyadi |
+| [Camiseta branca plana](https://unsplash.com/photos/4rUYuwJ2vGw) | mockupbee |
+| Camiseta preta, [frente](https://unsplash.com/photos/6Nub980bI3I) e [costas](https://unsplash.com/photos/u6n1HrW0sdQ) | Ryan Hoffman |
+| Manga longa preta, [frente](https://unsplash.com/photos/A7f7XRKgUWc) e [costas](https://unsplash.com/photos/982Nb-awyVE) | Ryan Hoffman |
+| [Camiseta branca no corpo](https://unsplash.com/photos/ogmenj2NGho) e [manga longa branca](https://unsplash.com/photos/7cERndkOyDw) | Mediamodifier |
+| [Camiseta preta no corpo](https://unsplash.com/photos/zneickOATGk) | Unsplash |
+| [Oversized](https://unsplash.com/photos/0-xh31d5nHA) | engin akyurt |
+| [Regata e shorts](https://unsplash.com/photos/f5zJ3Cr5M3M) e [regata preta](https://unsplash.com/photos/paHs1iV7_Xk) | Alexis Maxell |
+| [Ecobag](https://unsplash.com/photos/smTDI-z1rlY) | Brando Makes Branding |
+| [Garrafa](https://unsplash.com/photos/OUjR8lrGccs) | personalgraphic.com |
